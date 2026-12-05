@@ -1,0 +1,1 @@
+{"author":"wantakimax6","description":"One Line, 2027: The Bold Bitcoin and AI Call — a single bold, checkable prediction about Bitcoin and AI in 2027 for make.fun","engines":{"node":">=22"},"license":"MIT","main":"main.ts","type":"module","name":"bitcoin-ai-2027-one-line","scripts":{"start":"node main.ts"},"version":"1.0.0"}
